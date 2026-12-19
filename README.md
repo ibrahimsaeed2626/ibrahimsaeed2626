@@ -52,13 +52,11 @@ I explore how web applications break — and how to fix them. I practice offensi
 <img src="assets/section-stats.svg" alt="GitHub Stats" width="100%" />
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ibrahimsaeed2626&show_icons=true&include_all_commits=true&hide=issues,prs&rank_icon=github&bg_color=0D1117&title_color=58A6FF&icon_color=3FB950&text_color=C9D1D9&border_color=21262D" alt="GitHub Stats" />
-  &nbsp;
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ibrahimsaeed2626&layout=compact&langs_count=6&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_color=21262D" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ibrahimsaeed2626&theme=github_dark" alt="Profile Summary" />
   <br/><br/>
   <img src="https://streak-stats.demolab.com?user=ibrahimsaeed2626&border=21262D&background=0D1117&stroke=21262D&ring=58A6FF&fire=3FB950&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
-  <br/><br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ibrahimsaeed2626&theme=github_dark" alt="Profile Summary" />
+  &nbsp;
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ibrahimsaeed2626&theme=github_dark" alt="GitHub Stats" />
 </div>
 
 <br/>

@@ -18,12 +18,14 @@
 ### عناصر الجرافيك الخارجية المستخدمة
 
 - **Typing SVG** (`readme-typing-svg.demolab.com`) — السطر المتحرك تحت البانر
-- **Shields.io** —badges الأدوات والمهارات
-- **github-readme-stats** — كارت الإحصائيات واللغات
-- **streak-stats** — كارت الـ Streak
-- **github-profile-summary-cards** — كارت ملخص البروفايل (المساهمات)
+- **Shields.io** — badges الأدوات والمهارات
+- **github-profile-summary-cards** — كارت ملخص البروفايل + كارت الإحصائيات (متوافقين مع بعض في الستايل)
+- **streak-stats** (`streak-stats.demolab.com`) — كارت الـ Streak
 
-> لو أي كارت خارجي مش ظاهر مؤقتاً، دي مشكلة سيرفر الخدمة المجانية وغالباً بترجع لوحدها. كروت الـ Vercel المجانية أحياناً بتدي 402 لو الخدمة اتوقفت — ساعتها امسح الكارت ده أو استبدله.
+> ملحوظة: كارت **Top Languages** من `github-readme-stats` اتشال مؤقتاً لأنه كان بيرجع "No languages data" (مفيش غير fork واحد على الحساب). لما تنشر repos خاصة بيك، تقدر ترجّعه لو حبيت:
+> `https://github-readme-stats.vercel.app/api/top-langs/?username=ibrahimsaeed2626&layout=compact&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_color=21262D`
+>
+> لو أي كارت خارجي مش ظاهر مؤقتاً، دي مشكلة سيرفر الخدمة المجانية وغالباً بترجع لوحدها.
 
 ---
 
