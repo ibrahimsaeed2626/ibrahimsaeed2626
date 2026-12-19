@@ -63,10 +63,10 @@ I explore how web applications break — and how to fix them. I practice offensi
 
 | Writeup | What it covers | Tools | Status |
 | :--- | :--- | :--- | :---: |
-| **SQL Injection — PortSwigger Web Security Academy** | WHERE-clause injection · UNION-based attacks · Blind SQLi with conditional responses & errors | Burp Suite, DevTools | ![In progress](https://img.shields.io/badge/IN_PROGRESS-D29922?style=flat-square&labelColor=0D1117) |
-| **DVWA — SQL Injection & Blind SQL Injection** *(Medium)* | Exploitation, root-cause analysis & remediation notes | Burp Suite, SQLMap, Kali Linux | ![In progress](https://img.shields.io/badge/IN_PROGRESS-D29922?style=flat-square&labelColor=0D1117) |
+| [**SQL Injection — PortSwigger Web Security Academy**](https://github.com/ibrahimsaeed2626/sqli-writeups) | WHERE-clause injection · UNION-based attacks · Blind SQLi with conditional responses & errors | Burp Suite, DevTools | ![Published](https://img.shields.io/badge/PUBLISHED-1A7F37?style=flat-square&labelColor=0D1117) |
+| [**DVWA — SQL Injection & Blind SQL Injection**](https://github.com/ibrahimsaeed2626/dvwa-labs) *(Medium)* | Exploitation, root-cause analysis & remediation notes | Burp Suite, SQLMap, Kali Linux | ![Published](https://img.shields.io/badge/PUBLISHED-1A7F37?style=flat-square&labelColor=0D1117) |
 
-> Full writeups are being prepared for publication as dedicated repositories.
+> More writeups coming soon — currently exploring XSS, authentication, and access control flaws.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-stats.svg" />

@@ -9,11 +9,15 @@
 
 | الملف | الوظيفة |
 | --- | --- |
-| `assets/banner.svg` | البانر الرئيسي (الاسم + الشيلد + الدور) |
-| `assets/section-*.svg` | عناوين الأقسام (About / Tools / Work / Stats / Connect) |
-| `assets/footer.svg` | الفوتر |
+| `assets/banner.svg` / `assets/banner-light.svg` | البانر الرئيسي — نسخة للثيم الداكن ونسخة للفاتح |
+| `assets/section-*.svg` / `assets/section-*-light.svg` | عناوين الأقسام (About / Tools / Work / Stats / Connect) للثيمين |
+| `assets/footer.svg` / `assets/footer-light.svg` | الفوتر للثيمين |
 
-غيّر الألوان أو النصوص من داخل ملفات الـ SVG مباشرة لو حبيت (الألوان الأساسية: `#58A6FF` أزرق، `#3FB950` أخضر، `#39C5CF` سماوي، والخلفية `#0D1117`).
+الـ README بيستخدم `<picture>` مع `prefers-color-scheme` عشان GitHub يبدّل الصور تلقائياً حسب ثيم الزائر (Dark / Light).
+
+غيّر الألوان أو النصوص من داخل ملفات الـ SVG مباشرة لو حبيت:
+- **الوضع الداكن**: أزرق `#58A6FF`، أخضر `#3FB950`، سماوي `#39C5CF`، خلفية `#0D1117`
+- **الوضع الفاتح**: أزرق `#0969DA`، أخضر `#1A7F37`، خلفية `#FFFFFF`
 
 ### عناصر الجرافيك الخارجية المستخدمة
 
@@ -73,35 +77,52 @@ gh repo create ibrahimsaeed2626 --public --source=. --remote=origin --push
 
 ---
 
-## 3) الـ Repos: ترتيب مهم
+## 3) الـ Repos
 
-1. **متسيبهوش فاضي**: عندك حالياً fork واحد بس (`shifaa-project`). ارفع شغلك الحقيقي كـ repos.
-2. **حوّل التقارير اللي عندك لـ repos منظمة** (خطوة تالية مقترحة):
-   - `sqli-writeups` — تقرير PortSwigger SQL Injection Labs (Markdown + screenshots)
-   - `dvwa-labs` — تقرير DVWA Lab 5 (SQL Injection & Blind SQLi - Medium)
-3. **لكل repo**:
-   - README واضح: الهدف، البيئة، الخطوات، النتيجة، والـ Remediation
-   - Description قصير + Topics زي: `cybersecurity`, `sql-injection`, `penetration-testing`, `dvwa`, `portswigger`, `owasp`
-4. **اعمل Pin** لأفضل 6 repos من البروفايل (Customize your pins).
-5. **خلي بالك من الخصوصية**: قبل رفع أي screenshots أو تقارير، راجع إن مفيش إيميل شخصي، أسماء، أو tokens ظاهرة.
+الـ repos المنشورة حالياً على الحساب:
+
+| Repo | المحتوى |
+| --- | --- |
+| [`sqli-writeups`](https://github.com/ibrahimsaeed2626/sqli-writeups) | 3 writeups لمعامل PortSwigger SQL Injection + سكربت الاستخراج الأعمى (`scripts/blind-extract.js`) |
+| [`dvwa-labs`](https://github.com/ibrahimsaeed2626/dvwa-labs) | تقرير DVWA Lab 5 — SQL Injection & Blind SQL Injection (Medium) |
+| `ibrahimsaeed2626` | الـ Profile README + ملفات الجرافيك |
+| `shifaa-project` | Fork لمشروع TypeScript |
+
+**خطوات مهمة:**
+1. **اعمل Pin** لأفضل 6 repos من البروفايل (زرار **Customize your pins**): pin `sqli-writeups` و `dvwa-labs` و `ibrahimsaeed2626`.
+2. **ضيف الـ screenshots**: في ملفات التقارير فيه أماكن معلّمة بـ `<!-- TODO: add screenshot ... -->` — ضيف صورك تحت فولدر `docs/screenshots/` واربطها.
+3. **خلي بالك من الخصوصية**: قبل رفع أي screenshots راجع إن مفيش إيميل شخصي، أسماء، أو tokens ظاهرة.
 
 ---
 
-## 4) بعد ما الـ repos تتنشر
+## 4) Snake Animation (محتاجة صلاحية `workflow`)
 
-عدّل قسم `Featured Work` في `README.md` وحوّله لينكات حقيقية، مثلاً:
+ملف الـ workflow جاهز في `.github/workflows/snake.yml` (بيولّد `snake.svg` و `snake-light.svg` على branch اسمه `output` كل يوم وعند كل push لـ `main`).
 
-```markdown
-## Security Writeups
+الـ token الحالي بتاع `gh` مش معاه صلاحية `workflow`، فشغّل:
 
-| Writeup | Topics |
-| --- | --- |
-| [SQL Injection — PortSwigger Web Security Academy](https://github.com/ibrahimsaeed2626/sqli-writeups) | WHERE-clause, UNION-based, Blind (boolean & error) |
-| [DVWA — SQL Injection & Blind SQL Injection (Medium)](https://github.com/ibrahimsaeed2626/dvwa-labs) | Burp Suite, SQLMap, remediation |
+```powershell
+gh auth refresh -h github.com -s workflow,user
 ```
+
+وبعدها من داخل فولدر `github-profile`:
+
+```powershell
+git add .github/workflows/snake.yml README.md
+git commit -m "Add contribution snake animation"
+git push
+gh workflow run "Generate Snake Animation"
+```
+
+> الـ `user` scope كمان بيسمح بتحديث الـ Bio تلقائياً:
+> `gh api user -X PATCH -f bio="Cybersecurity enthusiast focused on web application pentesting | Documenting SQLi & OWASP Top 10 labs"`
+
+---
 
 ## 5) إضافات اختيارية لاحقاً
 
-- **GitHub Stats cards** (github-readme-stats) — سيبها لما يبقى عندك commits و repos كفاية.
+- **صور الـ screenshots** للتقارير (أكبر إضافة ممكنة).
 - **حسابات TryHackMe / HackTheBox** — ضيف اللينكات في `Connect` لو عندك.
+- **LinkedIn / Email** — شيل التعليق من البلوك الموجود في قسم `Connect` في `README.md`.
 - **شهادات** (لو خلصت مسارات زي Google Cybersecurity أو eJPT) — ضيفها في قسم `Certifications`.
+- **Top Languages card** — لما ينزل لك repos بلغات مختلفة، تقدر ترجّع الكارت من `github-readme-stats`.
