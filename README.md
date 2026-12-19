@@ -80,6 +80,12 @@ I explore how web applications break — and how to fix them. I practice offensi
   <img src="https://streak-stats.demolab.com?user=ibrahimsaeed2626&border=21262D&background=0D1117&stroke=21262D&ring=58A6FF&fire=3FB950&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
   &nbsp;
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ibrahimsaeed2626&theme=github_dark" alt="GitHub Stats" />
+  <br/><br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ibrahimsaeed2626/ibrahimsaeed2626/output/snake.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ibrahimsaeed2626/ibrahimsaeed2626/output/snake-light.svg" />
+    <img src="https://raw.githubusercontent.com/ibrahimsaeed2626/ibrahimsaeed2626/output/snake.svg" alt="Snake animation eating the contribution graph" />
+  </picture>
 </div>
 
 <br/>
