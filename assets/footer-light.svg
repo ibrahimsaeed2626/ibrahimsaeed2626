@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="72" viewBox="0 0 1280 72" fill="none" role="img" aria-label="Practice ethically, document clearly, keep learning">
+  <defs>
+    <linearGradient id="topGlow" x1="440" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1A7F37" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#0D9488"/>
+      <stop offset="1" stop-color="#0969DA" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="1279" height="71" rx="12" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <rect x="440" y="0" width="400" height="2.5" rx="1.25" fill="url(#topGlow)"/>
+  <text x="640" y="43" text-anchor="middle" font-family="'Cascadia Code','Fira Code',Consolas,'Courier New',monospace" font-size="15" letter-spacing="1.4" fill="#57606A"><tspan fill="#1A7F37">$</tspan> practice ethically <tspan fill="#D0D7DE">/</tspan> document clearly <tspan fill="#D0D7DE">/</tspan> keep learning</text>
+</svg>

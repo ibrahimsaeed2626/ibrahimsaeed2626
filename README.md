@@ -1,14 +1,25 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Ibrahim Saeed — Cybersecurity Enthusiast" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
+    <img src="assets/banner-light.svg" alt="Ibrahim Saeed — Cybersecurity Enthusiast" width="100%" />
+  </picture>
   <br/><br/>
   <a href="https://github.com/ibrahimsaeed2626">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Web+Application+Penetration+Testing;SQL+Injection+%C2%B7+OWASP+Top+10;Clear%2C+reproducible+security+writeups" alt="Typing SVG" />
   </a>
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=ibrahimsaeed2626&label=Profile%20views&color=0969DA&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/ibrahimsaeed2626?label=Followers&style=for-the-badge&color=1F6FEB&logo=github" alt="Followers" />
 </div>
 
 <br/>
 
-<img src="assets/section-about.svg" alt="About Me" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-about.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-about-light.svg" />
+  <img src="assets/section-about-light.svg" alt="About Me" width="100%" />
+</picture>
 
 I explore how web applications break — and how to fix them. I practice offensive security in controlled lab environments, then document each vulnerability in clear, reproducible writeups covering exploitation, root cause, and remediation.
 
@@ -25,7 +36,11 @@ I explore how web applications break — and how to fix them. I practice offensi
 ![OWASP Top 10](https://img.shields.io/badge/OWASP_Top_10-0D1117?style=for-the-badge&logo=owasp&logoColor=white)
 ![SQL Injection](https://img.shields.io/badge/SQL_Injection-1A7F37?style=for-the-badge&logoColor=white)
 
-<img src="assets/section-tools.svg" alt="Tools & Technologies" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-tools.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-tools-light.svg" />
+  <img src="assets/section-tools-light.svg" alt="Tools & Technologies" width="100%" />
+</picture>
 
 **Offensive Security**
 
@@ -40,7 +55,11 @@ I explore how web applications break — and how to fix them. I practice offensi
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-<img src="assets/section-work.svg" alt="Featured Work" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-work.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-work-light.svg" />
+  <img src="assets/section-work-light.svg" alt="Featured Work" width="100%" />
+</picture>
 
 | Writeup | What it covers | Tools | Status |
 | :--- | :--- | :--- | :---: |
@@ -49,7 +68,11 @@ I explore how web applications break — and how to fix them. I practice offensi
 
 > Full writeups are being prepared for publication as dedicated repositories.
 
-<img src="assets/section-stats.svg" alt="GitHub Stats" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-stats.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-stats-light.svg" />
+  <img src="assets/section-stats-light.svg" alt="GitHub Stats" width="100%" />
+</picture>
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ibrahimsaeed2626&theme=github_dark" alt="Profile Summary" />
@@ -61,7 +84,11 @@ I explore how web applications break — and how to fix them. I practice offensi
 
 <br/>
 
-<img src="assets/section-connect.svg" alt="Connect" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-connect.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/section-connect-light.svg" />
+  <img src="assets/section-connect-light.svg" alt="Connect" width="100%" />
+</picture>
 
 <div align="center">
   <a href="https://github.com/ibrahimsaeed2626"><img src="https://img.shields.io/badge/GitHub-ibrahimsaeed2626-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -73,4 +100,8 @@ I explore how web applications break — and how to fix them. I practice offensi
 
 <br/>
 
-<img src="assets/footer.svg" alt="Practice ethically · Document clearly · Keep learning" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
+  <img src="assets/footer-light.svg" alt="Practice ethically · Document clearly · Keep learning" width="100%" />
+</picture>

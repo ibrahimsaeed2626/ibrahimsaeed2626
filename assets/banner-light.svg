@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" fill="none" role="img" aria-label="Ibrahim Saeed — Cybersecurity Enthusiast, Web Application Penetration Testing">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#F6F8FA"/>
+      <stop offset="1" stop-color="#EDF4FF"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="1006" y1="0" x2="1164" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0969DA"/>
+      <stop offset="0.55" stop-color="#0D9488"/>
+      <stop offset="1" stop-color="#1A7F37"/>
+    </linearGradient>
+    <linearGradient id="lineAccent" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1A7F37"/>
+      <stop offset="0.5" stop-color="#0D9488"/>
+      <stop offset="1" stop-color="#0969DA"/>
+    </linearGradient>
+    <linearGradient id="nameFill" x1="80" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#1F4E8C"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1100 70) rotate(120) scale(320 230)">
+      <stop offset="0" stop-color="#0969DA" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0969DA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 290) rotate(-40) scale(340 190)">
+      <stop offset="0" stop-color="#1A7F37" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#1A7F37" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gridFade" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1090 150) scale(560 330)">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="1280" height="300" fill="url(#gridFade)"/>
+    </mask>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#C9D6E6" stroke-width="1"/>
+    </pattern>
+    <filter id="shieldShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0969DA" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="300" fill="url(#bg)"/>
+  <rect width="1280" height="300" fill="url(#grid)" opacity="0.8" mask="url(#gridMask)"/>
+  <rect width="1280" height="300" fill="url(#glowA)"/>
+  <rect width="1280" height="300" fill="url(#glowB)"/>
+
+  <!-- Terminal prompt -->
+  <text x="84" y="84" font-family="'Cascadia Code','Fira Code',Consolas,'Courier New',monospace" font-size="19" letter-spacing="1" fill="#1A7F37">$ whoami</text>
+
+  <!-- Name -->
+  <text x="82" y="152" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="60" font-weight="700" letter-spacing="0.5" fill="url(#nameFill)">Ibrahim Saeed</text>
+  <rect x="84" y="171" width="92" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Role -->
+  <text x="84" y="210" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#0969DA">CYBERSECURITY ENTHUSIAST</text>
+  <text x="84" y="238" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="2.6" fill="#57606A">WEB APPLICATION PENETRATION TESTING</text>
+
+  <!-- Shield emblem -->
+  <g transform="translate(1085 150)">
+    <circle r="140" stroke="#0969DA" stroke-opacity="0.20" stroke-width="1.5" stroke-dasharray="5 9" fill="none"/>
+    <circle r="112" stroke="#0D9488" stroke-opacity="0.16" stroke-width="1" fill="none"/>
+    <path d="M0 -92 L78 -62 V-10 C78 38 46 76 0 94 C-46 76 -78 38 -78 -10 V-62 Z" fill="#FFFFFF" filter="url(#shieldShadow)" stroke="url(#accent)" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M0 -74 L62 -50 V-10 C62 30 36 60 0 76 C-36 60 -62 30 -62 -10 V-50 Z" fill="none" stroke="#0969DA" stroke-opacity="0.28" stroke-width="1.2"/>
+    <rect x="-22" y="-4" width="44" height="36" rx="7" fill="none" stroke="#1A7F37" stroke-width="3"/>
+    <path d="M-14 -4 V-17 A14 14 0 0 1 14 -17 V-4" fill="none" stroke="#1A7F37" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="0" cy="11" r="4.5" fill="#1A7F37"/>
+    <rect x="-1.8" y="12" width="3.6" height="10" rx="1.8" fill="#1A7F37"/>
+  </g>
+
+  <!-- Bottom accent -->
+  <rect x="0" y="296" width="1280" height="4" fill="url(#lineAccent)" opacity="0.9"/>
+</svg>
